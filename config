@@ -99,7 +99,7 @@ input "type:keyboard" {
     bindsym $mod+Shift+c reload
 
     # Screenshot
-    bindsym $mod+Shift+S exec --no-startup-id grim -g "$(slurp)" - | wl-copy -t image/png
+    bindsym $mod+Shift+S exec --no-startup-id hyprshot -zm region --clipboard-only
 
     # Exit sway (logs you out of your Wayland session)
     bindsym $mod+Shift+e exec swaynag -t warning -m 'You pressed the exit shortcut. Do you really want to exit sway? This will end your Wayland session.' -B 'Yes, exit sway' 'swaymsg exit'
@@ -227,24 +227,25 @@ bindsym $mod+r mode "resize"
     bindsym --locked XF86MonBrightnessDown exec brightnessctl set 5%-
     bindsym --locked XF86MonBrightnessUp exec brightnessctl set 5%+
 
-
-blur enable
-blur_xray off
-blur_passes 3
-blur_radius 5
-blur_noise 0.02
-blur_brightness 1.0
-blur_contrast 1.0
-blur_saturation 1.0
+## BLUR
+# blur enable
+# blur_xray off
+# blur_passes 3
+# blur_radius 8
+# blur_noise 0.02
+# blur_brightness 1.0
+# blur_contrast 1.0
+# blur_saturation 1.0
 
 default_border pixel 1
+corner_radius 5
 
 gaps inner 10
 gaps outer 5
 
-set $bg #0b0e14
-set $fg #ff8f40
-set $text #bfbdb6
+set $bg #000000
+set $fg #ffffff
+set $text #999999
 
 client.focused $fg $fg $bg $fg $fg
 client.unfocused $bg $bg $text $bg $bg
