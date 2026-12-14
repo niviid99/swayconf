@@ -15,7 +15,7 @@ set $down j
 set $up k
 set $right l
 # Your preferred terminal emulator
-set $term foot
+set $term kitty
 # Your preferred application launcher
 set $menu fuzzel
 
@@ -237,8 +237,8 @@ bindsym $mod+r mode "resize"
 # blur_contrast 1.0
 # blur_saturation 1.0
 
-default_border pixel 1
-corner_radius 5
+default_border pixel 3
+corner_radius 0
 
 gaps inner 10
 gaps outer 5
