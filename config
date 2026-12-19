@@ -240,12 +240,12 @@ bindsym $mod+r mode "resize"
 default_border pixel 3
 corner_radius 0
 
-gaps inner 10
-gaps outer 5
+gaps inner 0
+gaps outer 0
 
-set $bg #000000
-set $fg #ffffff
-set $text #999999
+set $bg #2e3440
+set $fg #d8dee9
+set $text #eceff4
 
 client.focused $fg $fg $bg $fg $fg
 client.unfocused $bg $bg $text $bg $bg
@@ -253,9 +253,9 @@ client.unfocused $bg $bg $text $bg $bg
 #
 # Read `man 5 sway-bar` for more information about this section.
 bar {
-    position top
+    position bottom
 
-    gaps 0 30 0 30
+    gaps 0 0 0 0
 
     # When the status_command prints a new line to stdout, swaybar updates.
     # The default just shows the current date and time.
