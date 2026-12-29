@@ -32,7 +32,8 @@ exec_always --no-startup-id swaybg -i $HOME/.bg/current -m fill
 
 
 exec --no-startup-id xwayland-satellite
-#
+exec_always --no-startup-id xrandr --output DVI-D-1 --primary
+
 # Example configuration:
 #
 #   output HDMI-A-1 resolution 1920x1080 position 1920,0
@@ -243,9 +244,9 @@ corner_radius 0
 gaps inner 0
 gaps outer 0
 
-set $bg #2e3440
-set $fg #d8dee9
-set $text #eceff4
+set $bg #000000
+set $fg #ffffff
+set $text #ffffff
 
 client.focused $fg $fg $bg $fg $fg
 client.unfocused $bg $bg $text $bg $bg
